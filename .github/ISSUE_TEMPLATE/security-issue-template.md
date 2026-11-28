@@ -14,11 +14,11 @@ Select the report type:
 - [ ] Link(s)/website(s) or description(s) that leads visitors to a phishing page
 - [ ] Other (explain below)
 
-Description of the issue(s):
+Description of the issue(s):  
 [Explaination]
 
-Where the content is found:
+Where the content is found:  
 [Relative location(s) in README.md or line number(s)]
 
-Suggested solution(s):
+Suggested solution(s):  
 [Optional]
