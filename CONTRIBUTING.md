@@ -11,18 +11,29 @@ Guidelines to follow:
 8. The pull request title should be in the format of: `Add [Project]`
 9. Please use the `Addition` pull request template.
 10. Wait patiently for me to review the pull request. I will respond to the pull request in under one week (usually under 48 hours).
-## Creating issues
+## Other contributions
+Besides adding additional resources to this repository, there are many tasks I would greatly appreciate help with:
+- Checking for dead links
+- Checking for incorrect spelling and/or changing grammer in descriptions/links
+- Checking for the issues listed in SECURITY.md
+- Fixing the ordering of links/sections
+- Updating information
+
+Keep contributions within `README.md` and `CONTRIBUTING.md` files. The other files are not to be modified by anyone except _Polycarbohydrate_.
+
+## Issue Templates
 There are three issue templates for use:
 - Feature request: If you have an idea for an addition/modification to the repository. This includes adding more items to the awesome-list, reordering of items, text/description modifications, and more. Feel free to use this if you have an idea that could benefit this repository.
-- Security: Use this template if you discover a problem listed in SECURITY.md. Additionally, you may privately report this issue. [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)
+- Security: Use this template if you discover a problem listed in SECURITY.md. Additionally, you may [privately report](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately) an issue.
 - Standard: Catch-all issue template. If you have an issue that does not fall into the above categories you may use this template. Feel free to modify or delete the prefilled form content if necessary.
 
+I highly recommend to use one of the three templates. If you wish not to, there is a `Blank` issue template where you can create an issue from scratch.
+
 You can preview the templates by selecting `New Issue`, selecting the issue template you would like to view, and closing/canceling the window once you are done viewing. Alternatively, you may go to the [issue template folder](https://github.com/Polycarbohydrate/awesome-tor/tree/main/.github/ISSUE_TEMPLATE) in this repository and viewing the markdown files there.
-## Creating pull requests
-There are two pull request templates for use:
+## Pull request templates
+There are three pull request templates for use:
 - Addition: A template for adding items/tools/projects to _awesome-tor_.
 - Security: A template for fixing a security related issue. You must have created an issue prior.
 - Standard: Catch-all pull request template. This is for pull requests that are not additions to this repository. Feel free to modify or delete the prefilled form content if necessary.
-
 ## Questions?
-[Create an issue](https://github.com/Polycarbohydrate/awesome-tor/issues) using the `Blank` template.
+[Create an issue](https://github.com/Polycarbohydrate/awesome-tor/issues) using the `Blank` template. Ask your question(s) there.
