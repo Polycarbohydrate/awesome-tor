@@ -1,6 +1,6 @@
 # Contribution Guidelines
 This project is released with a [Contributor Code of Conduct](https://github.com/Polycarbohydrate/awesome-tor/blob/main/CODE_OF_CONDUCT.md). By participating in this project, you agree to abide by its terms.
-## Adding an item/project/tool to `awesome-tor`
+## Adding an item/project/tool to _awesome-tor_
 Guidelines to follow:
 1. Must be related to [The Tor Project](https://www.torproject.org/).
 2. It must not be generated/created **entirely** by AI. AI assisted tools/projects will be accepted on a case-by-case basis. For example, a project with multilingual translations done by AI is fine when the majority of the original work is human made.  
@@ -19,7 +19,7 @@ There are three issue templates for use:
 You can preview the templates by selecting `New Issue`, selecting the issue template you would like to view, and closing/canceling the window once you are done viewing. Alternatively, you may go to the [issue template folder](https://github.com/Polycarbohydrate/awesome-tor/tree/main/.github/ISSUE_TEMPLATE) in this repository and viewing the markdown files there.
 ## Creating pull requests
 There are two pull request templates for use:
-- Addition: A template for adding items/tools/projects to `awesome-tor`.
+- Addition: A template for adding items/tools/projects to _awesome-tor_.
 - Standard: Catch-all pull request template. This is for pull requests that are not additions to this repository. Feel free to modify or delete the prefilled form content if necessary.
 
 ## Questions?
