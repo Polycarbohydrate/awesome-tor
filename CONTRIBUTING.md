@@ -6,10 +6,11 @@ Guidelines to follow:
 2. It must not be generated/created **entirely** by AI. AI assisted tools/projects will be accepted on a case-by-case basis. For example, a project with multilingual translations done by AI is fine when the majority of the original work is human made.  
 3. The item/tool/project must be of general interest. Adding a GitHub repository of a 20 line python program that scrapes torproject.org is likely to be rejected. The addition must have some value.
 5. If adding a GitHub, GitLab, Codeberg, etc. make sure the repository is not archived. Exceptions are made for relatively big or important projects.
-6. Make sure all of your spelling and grammer in the commit is correct; adhere to standard English conventions.
-7. The pull request title should be in the format of: `Add [Project]`
-8. Please use the `Addition` pull request template.
-9. Wait patiently for me to review the pull request. I will respond to the pull request in under one week (usually under 48 hours).
+6. If you are adding multiple projects, please create a seperate pull request for each one.
+7. Make sure all of your spelling and grammer in the commit is correct; adhere to standard English conventions.
+8. The pull request title should be in the format of: `Add [Project]`
+9. Please use the `Addition` pull request template.
+10. Wait patiently for me to review the pull request. I will respond to the pull request in under one week (usually under 48 hours).
 ## Creating issues
 There are three issue templates for use:
 - Feature request: If you have an idea for an addition/modification to the repository. This includes adding more items to the awesome-list, reordering of items, text/description modifications, and more. Feel free to use this if you have an idea that could benefit this repository.
@@ -20,7 +21,8 @@ You can preview the templates by selecting `New Issue`, selecting the issue temp
 ## Creating pull requests
 There are two pull request templates for use:
 - Addition: A template for adding items/tools/projects to _awesome-tor_.
+- Security: A template for fixing a security related issue. You must have created an issue prior.
 - Standard: Catch-all pull request template. This is for pull requests that are not additions to this repository. Feel free to modify or delete the prefilled form content if necessary.
 
 ## Questions?
-[Create an issue](https://github.com/Polycarbohydrate/awesome-tor/issues) using the `Standard` template. You may delete the template content and ask your question(s).
+[Create an issue](https://github.com/Polycarbohydrate/awesome-tor/issues) using the `Blank` template.
