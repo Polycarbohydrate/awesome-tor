@@ -1,12 +1,26 @@
 # Contribution Guidelines
-This project is released with a [Contributor Code of Conduct](https://github.com/Polycarbohydrate/awesome-tor/blob/main/code-of-conduct.md). By participating in this project, you agree to abide by its terms.
-## Adding to the list - Read ALL twice
-- Make sure the grammer and punctuation is correct.
-- The addition can be something that fixes typos, grammer mistakes, updates information, removes dead links, etc.
-- No archived repositories or archived GitLab projects.
-- It must relate to this awesome list.
-- The addition must be useful.
-- Capitalize proper nouns as well. `(Don't do: python ❌| Do: Python ✅| Don't do: Gitlab ❌| Do: GitLab ✅)`
-- The pull request should be in the format of `Add *Name of thing* (Add Tor Browser ✅).`
-- If you followed all the above steps, your addition would be awesome!
-- Note: Even if this repository isn't that active, feel free to make a pull request. I will review every one in a timely manner.
+This project is released with a [Contributor Code of Conduct](https://github.com/Polycarbohydrate/awesome-tor/blob/main/CODE_OF_CONDUCT.md). By participating in this project, you agree to abide by its terms.
+## Adding an item/project/tool to `awesome-tor`
+Guidelines to follow:
+1. Must be related to [The Tor Project](https://www.torproject.org/).
+2. It must not be generated/created **entirely** by AI. AI assisted tools/projects will be accepted on a case-by-case basis. For example, a project with multilingual translations done by AI is fine when the majority of the original work is human made.  
+3. The item/tool/project must be of general interest. Adding a GitHub repository of a 20 line python program that scrapes torproject.org is likely to be rejected. The addition must have some value.
+5. If adding a GitHub, GitLab, Codeberg, etc. make sure the repository is not archived. Exceptions are made for relatively big or important projects.
+6. Make sure all of your spelling and grammer in the commit is correct; adhere to standard English conventions.
+7. The pull request title should be in the format of: `Add [Project]`
+8. Please use the `Addition` pull request template.
+9. Wait patiently for me to review the pull request. I will respond to the pull request in under one week (usually under 48 hours).
+## Creating issues
+There are three issue templates for use:
+- Feature request: If you have an idea for an addition/modification to the repository. This includes adding more items to the awesome-list, reordering of items, text/description modifications, and more. Feel free to use this if you have an idea that could benefit this repository.
+- Security: Use this template if you discover a problem listed in SECURITY.md. Additionally, you may privately report this issue. [Privately reporting a security vulnerability](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately)
+- Standard: Catch-all issue template. If you have an issue that does not fall into the above categories you may use this template. Feel free to modify or delete the prefilled form content if necessary.
+
+You can preview the templates by selecting `New Issue`, selecting the issue template you would like to view, and closing/canceling the window once you are done viewing. Alternatively, you may go to the [issue template folder](https://github.com/Polycarbohydrate/awesome-tor/tree/main/.github/ISSUE_TEMPLATE) in this repository and viewing the markdown files there.
+## Creating pull requests
+There are two pull request templates for use:
+- Addition: A template for adding items/tools/projects to `awesome-tor`.
+- Standard: Catch-all pull request template. This is for pull requests that are not additions to this repository. Feel free to modify or delete the prefilled form content if necessary.
+
+## Questions?
+[Create an issue](https://github.com/Polycarbohydrate/awesome-tor/issues) using the `Standard` template. You may delete the template content and ask your question(s).
