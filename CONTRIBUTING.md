@@ -35,5 +35,9 @@ There are three pull request templates for use:
 - Addition: A template for adding items/tools/projects to _awesome-tor_.
 - Security: A template for fixing a security related issue. You must have created an issue prior.
 - Standard: Catch-all pull request template. This is for pull requests that are not additions to this repository. Feel free to modify or delete the prefilled form content if necessary.
-## Questions?
+## FAQs
+Most questions you may have with GitHub can be resolved with the [GitHub Docs](https://docs.github.com/).
+### In the templates, how do I mark a task list complete?
+Place a `X` inside the two brackets: `[X]`. [GitHub Docs for Task List](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#task-lists)
+### Additional support
 [Create an issue](https://github.com/Polycarbohydrate/awesome-tor/issues) using the `Blank` template. Ask your question(s) there.
