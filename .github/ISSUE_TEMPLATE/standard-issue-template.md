@@ -10,9 +10,9 @@ type: Bug
 
 Select the report type(s):
 - [ ] Dead link(s)
-- [ ] Incorrectly spelled link(s) or description(s)
-- [ ] Incorrectly ordered item(s)
 - [ ] Incorrect grammer and/or punctuation
+- [ ] Incorrectly ordered item(s)
+- [ ] Incorrectly spelled link(s) or description(s)
 - [ ] Other (explain below)
 
 Description of the issue(s):  

@@ -8,10 +8,10 @@ type: Bug
 
 ---
 
-Select the report type:
+Select the report type(s):
+- [ ] Link(s)/website(s) or description(s) that leads visitors to a phishing page
 - [ ] Link(s)/website(s) or description(s) that leads visitors to malware
 - [ ] Link(s)/website(s) or description(s) that leads visitors to scams
-- [ ] Link(s)/website(s) or description(s) that leads visitors to a phishing page
 - [ ] Other (explain below)
 
 Description of the issue(s):  

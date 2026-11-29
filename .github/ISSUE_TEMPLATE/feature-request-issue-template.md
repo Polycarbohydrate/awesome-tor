@@ -10,7 +10,7 @@ type: Feature
 
 Select the feature type(s):
 - [ ] New section(s)
-- [ ] New item(s)
+- [ ] New project(s)
 - [ ] Update a file besides the README.md
 - [ ] Other (explain below)
 
