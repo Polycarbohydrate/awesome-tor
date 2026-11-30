@@ -26,7 +26,7 @@ The following files and folders are where contributions are encouraged:
 - `README.md`
 
 For all other types of contributions, you may delete the content in the pull request template and start from scratch.
-## Issue Templates
+## Issue templates
 There are three issue templates for use:
 - Feature request: If you have an idea for an addition/modification to the repository. This includes adding more resources to the awesome-list, reordering of resources/sections, text/description modifications, and more. Feel free to use this if you have an idea that could benefit this repository.
 - Security: Use this template if you discover a problem listed in SECURITY.md. Alternatively, you may [privately report](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately) an issue.
