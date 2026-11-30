@@ -30,7 +30,7 @@ There are three issue templates for use:
 
 I highly recommend to use one of the three templates. If you wish not to, there is a `Blank` issue template where you can create an issue from scratch.
 
-You can preview the templates by selecting `New Issue`, selecting the issue template you would like to view, and closing/canceling the window once you are done viewing. Alternatively, you may go to the [issue template folder](https://github.com/Polycarbohydrate/awesome-tor/tree/main/.github/ISSUE_TEMPLATE) in this repository and viewing the markdown files there.
+You can preview the templates by selecting `New Issue`, selecting the issue template you would like to view, and closing/canceling the window once you are done viewing. Alternatively, you may go to the [issue template folder](https://github.com/Polycarbohydrate/awesome-tor/tree/main/.github/ISSUE_TEMPLATE) in this repository and view the markdown files there.
 ## Pull request templates
 There is a pull request template for adding resources to this repository. Please use it if you are adding resources to _Awesome Tor_.
 
