@@ -1,4 +1,4 @@
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 # [![awesome-tor-logo](https://github.com/Polycarbohydrate/awesome-tor/assets/169401794/d8c7415e-1874-49f5-a1c6-04b3a8aa689f)](https://www.torproject.org)
 > Awesome Tor is a curated list of resources, tools, and applications related to The Tor Project.
 
@@ -80,7 +80,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [nyx](https://nyx.torproject.org/) - CLI interface which includes detailed real-time information about your relay.
 - [offensive-tor-toolkit](https://github.com/atorrescogollo/offensive-tor-toolkit) - Bind/Reverse Shells, SOCKS, etc over Tor in Go.
 - [onion-grater](https://github.com/Whonix/onion-grater) - Whitelisting filter for dangerous Tor control protocol commands.
-- [Onionbalance](https://onionbalance.readthedocs.io/en/latest/) - A way to load balance onion services across multiple backend Tor instances.
+- [Onionbalance](https://onionservices.torproject.org/apps/base/onionbalance/) - A way to load balance onion services across multiple backend Tor instances.
 - [Onionoo](https://metrics.torproject.org/onionoo.html) - A web-based protocol to learn about currently running Tor relays and bridges.
 - [OnionScan](https://onionscan.org/) - Help operators of hidden services find and fix operational security issues with their services.
 - [OnionShare](https://onionshare.org/) - Anonymously share files, host website, and chat using the Tor network.
@@ -98,7 +98,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [StegoTorus](https://github.com/SRI-CSL/stegotorus) - A Camouflage Proxy for the Tor Anonymity System.
 - [Stem](https://stem.torproject.org/) - A Python controller library for Tor.
 - [Stormy](https://github.com/glamrock/stormy) - A wizard that helps people create Tor Onion Services with just a few clicks.
-- [Tallow](https://github.com/basil00/TorWall) - A program that redirects all outbound traffic from a Windows machine via the Tor anonymity network.
+- [Tallow](https://github.com/basil00/Tallow) - A program that redirects all outbound traffic from a Windows machine via the Tor anonymity network.
 - [Tor Metrics](https://metrics.torproject.org/) - Adjustable graphs to visualize the statistics of Tor.
 - [tor_box](https://github.com/CMoncur/tor_box) - An all-inclusive Tor configuration for Raspberry Pi, that serves as a relay and personal Tor network.
 - [Tor_Onion_Proxy](https://github.com/thaliproject/Tor_Onion_Proxy_Library) - Provides a .JAR and an .AAR file for embedding Tor into a Java or Android Program.
@@ -128,7 +128,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [BridgeDB](https://pythonhosted.org/bridgedb/) - A collection of backend servers used to distribute Tor Bridges.
 - [Conjure](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/conjure) - An anti-censorship tool in the refraction networking (a.k.a. decoy routing) lineage of circumvention systems.
 - [Flash Proxies](https://crypto.stanford.edu/flashproxy/) - Outdated and deprecated bridge type. It is a miniature proxy that runs in a web browser.
-- [fteproxy](https://fteproxy.org/) - Outdated and deprecated bridge type. Tor traffic resembles plain HTTP. The name stands for "Format-Transforming Encryption."
+- [fteproxy](https://github.com/kpdyer/fteproxy) - Outdated and deprecated bridge type. Tor traffic resembles plain HTTP. The name stands for "Format-Transforming Encryption."
 - [meek](https://support.torproject.org/glossary/meek/) - These pluggable transports make it look like you are browsing a major website instead of using Tor.
 - [obsf2](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/trac/-/issues/10314) - Outdated and deprecated bridge type. Predecessor of obsf3.
 - [obsf3](https://support.torproject.org/glossary/obfs3/) - Outdated and deprecated bridge type. Predecessor of obsf4.
@@ -152,7 +152,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Protocol Misidentification Made Easy with Format-Transforming Encryption](https://kpdyer.com/publications/ccs2013-fte.pdf) - How FTE worked.
 - [Russia Passes Bill Banning Tor](https://www.themoscowtimes.com/2021/12/08/russia-blocks-tor-anonymity-service-a75760) - Article about Russia banning VPNs and Tor.
 - [Scaling Tor hidden services](https://www.benthamsgaze.org/2015/11/17/scaling-tor-hidden-services/) - How to scale hidden services.
-- [ScrambleSuit: A Polymorph Network Protocol to Circumvent Censorship](http://arxiv.org/pdf/1305.3199) - How ScrambleSuit worked.
+- [ScrambleSuit: A Polymorph Network Protocol to Circumvent Censorship](https://arxiv.org/pdf/1305.3199) - How ScrambleSuit worked.
 - [Snowden Revelations](https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded) - The Snowden Revelations explained.
 - [State of the Onion - 2023](https://blog.torproject.org/event/state-of-the-onion-2023/) - Tor Project's annual virtual event where we share updates from teams and the community, highlighting their work and the impact it has made across the globe during the year.
 - [StegoTorus: A Camouflage Proxy for the Tor Anonymity System](https://www.freehaven.net/anonbib/cache/ccs2012-stegotorus.pdf) - A paper on how StegoTorus works.
