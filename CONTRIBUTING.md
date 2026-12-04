@@ -40,7 +40,7 @@ There is a pull request template for adding resources to this repository. Please
 
 For all other contributions, you may delete the content of the template and start from scratch.
 ## FAQs
-Most questions you may have with GitHub can be resolved with the [GitHub Docs](https://docs.github.com/).
+Most questions you may have with GitHub can be resolved with the [GitHub Docs](https://docs.github.com/en).
 ### How do I know if my addition to the list will be a good fit for _Awesome Tor_?
 Look through the resources currently listed in the repository to get a feel for what is likely to be accepted. If unsure, make a pull request and/or issue. It is very likely it will be accepted!
 ### In the templates, how do I mark a task list complete?
