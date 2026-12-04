@@ -50,7 +50,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 ### Tor / Tor Browser
 *Open-source web browser that enables anonymous communication by directing internet traffic through a free, worldwide, volunteer, overlay network to conceal location and usage from anyone conducting network surveillance or traffic analysis.*
 - [About](https://www.torproject.org/about/history/)
-- [Commmunity](https://community.torproject.org/)
+- [Community](https://community.torproject.org/)
 - [Donate](https://donate.torproject.org/)
 - [Download](https://www.torproject.org/download/)
 - [News](https://blog.torproject.org/)
