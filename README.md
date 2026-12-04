@@ -75,6 +75,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [kalitorify](https://github.com/brainfucksec/kalitorify) - Shell script to create a transparent proxy through Tor for Kali Linux OS.
 - [mini-tor](https://github.com/wbenny/mini-tor) - Smallest application size while accessing internet content and hidden service content.
 - [multitor](https://github.com/trimstray/multitor) - Create multiple Tor instances with load balancing.
+- [MyIPScan Tor Exit Node Check](https://myipscan.net/tools/tor-exit-node-check) - Check whether an IP address is in the Tor Project's published exit node list.
 - [node-Tor](https://github.com/Ayms/node-Tor) - JavaScript open-source implementation of the Tor protocol on the server side and browsers.
 - [nyx](https://nyx.torproject.org/) - CLI interface which includes detailed real-time information about your relay.
 - [offensive-tor-toolkit](https://github.com/atorrescogollo/offensive-tor-toolkit) - Bind/Reverse Shells, SOCKS, etc over Tor in Go.
