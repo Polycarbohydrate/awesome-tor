@@ -3,7 +3,7 @@ on:
   repository_dispatch:
   workflow_dispatch:
   schedule:
-    - cron: "00 18 * * *"
+    - cron: "00 22 * * *"
 jobs:
   linkChecker:
     runs-on: ubuntu-latest
