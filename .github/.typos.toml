@@ -1,5 +1,0 @@
-[default]
-locale = "en-us"
-
-[default.extend-identifiers]
-GlobaLeaks = "GlobaLeaks"
