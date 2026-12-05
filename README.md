@@ -123,7 +123,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [txtorcon](https://txtorcon.readthedocs.io/en/latest/) - An implementation of the control-spec for Tor using the Twisted networking library for Python.
 - [Vanguards](https://github.com/mikeperry-tor/vanguards) - This addon protects against guard discovery and related traffic analysis attacks.
 - [Whonix](https://www.whonix.org/) - OS designed for advanced security and privacy using the desktop-wide use of the Tor network.
-- [ZeroNet](https://zeronet.io/) - Free and uncensorable websites, using Bitcoin cryptography, the BitTorrent network, and Tor support.
+- [ZeroNet](https://github.com/hellozeronet/zeronet) - Free and uncensorable websites, using Bitcoin cryptography, the BitTorrent network, and Tor support.
 ## Bridges
 - [BridgeDB](https://pythonhosted.org/bridgedb/) - A collection of backend servers used to distribute Tor Bridges.
 - [Conjure](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/conjure) - An anti-censorship tool in the refraction networking (a.k.a. decoy routing) lineage of circumvention systems.
