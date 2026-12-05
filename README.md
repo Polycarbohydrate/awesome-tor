@@ -111,7 +111,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [tor.rb](https://github.com/dryruby/tor.rb) - This is a Ruby library for interacting with the Tor anonymity network.
 - [Tor2web](https://github.com/tor2web/Tor2web) - HTTP proxy software that enables access to Tor Hidden Services through common web browsers.
 - [TorBot](https://github.com/DedSecInside/TorBot) - Onion site crawler for data collection.
-- [TorChat-Mac](https://github.com/javerous/TorChat-Mac) - macOS native TorChat client.
+- [TorChat-Mac](https://codeberg.org/javerous/TorChat-Mac) - macOS native TorChat client.
 - [TorChat](https://github.com/prof7bit/TorChat) - Decentralized anonymous instant messenger on top of Tor Hidden Services.
 - [TorCheck](https://check.torproject.org/) - Determines if a visitor is using Tor or not.
 - [torDDoS](https://github.com/r3nt0n/torDDoS) - A Python tool to automatize DDoS attacks on a website from the Tor network.
