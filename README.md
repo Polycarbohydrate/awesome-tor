@@ -84,7 +84,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [OnionShare](https://onionshare.org/) - Anonymously share files, host website, and chat using the Tor network.
 - [OONI](https://ooni.org/) - Test the blocking of websites and apps. Measure the speed and performance of your network.
 - [Orbot](https://guardianproject.info/apps/org.torproject.android/) - Tor on Android.
-- [Orfox](https://guardianproject.info/apps/info.guardianproject.orfox/) - Modified Tor browser for Android. Requires Orbot.
+- [Orfox](https://web.archive.org/web/20261020203128/https://guardianproject.info/apps/info.guardianproject.orfox/) - Modified Tor browser for Android. Requires Orbot.
 - [php-torcontrol](https://github.com/dunglas/php-torcontrol) - TorControl is a PHP library to control a Tor server.
 - [Relay Search](https://metrics.torproject.org/rs.html) - Easy way to search for information about relays.
 - [Resilum Core](https://github.com/Resilum/resilum-core) - Multi-transport Reticulum node in Rust that carries mesh links over Tor through an external daemon or an embedded client.
