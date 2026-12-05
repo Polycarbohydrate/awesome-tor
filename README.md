@@ -18,25 +18,25 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [State of the Onion](#state-of-the-onion)
 - [Whistleblowing](#whistleblowing)
 ## Official Manual
-- [About Tor Browser](https://tb-manual.torproject.org/about/) - Learn what Tor Browser can do to protect your privacy and anonymity.
-- [Anti-fingerprinting](https://tb-manual.torproject.org/anti-fingerprinting/) - How Tor Browser mitigates browser fingerprinting.
+- [About Tor Browser](https://support.torproject.org/about-tor/) - Learn what Tor Browser can do to protect your privacy and anonymity.
+- [Anti-fingerprinting](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) - How Tor Browser mitigates browser fingerprinting.
 - [Bridges](https://tb-manual.torproject.org/bridges/) - Most Pluggable Transports, such as obfs4, rely on the use of "bridge" relays.
 - [Circumvention](https://tb-manual.torproject.org/circumvention/) - What to do if the Tor network is blocked.
-- [Downloading](https://tb-manual.torproject.org/downloading/) - How to download Tor Browser.
+- [Downloading](https://support.torproject.org/tor-browser/getting-started/downloading/) - How to download Tor Browser.
 - [Installation](https://tb-manual.torproject.org/installation/) - Installing Tor Browser.
-- [Known Issues](https://tb-manual.torproject.org/known-issues/) - Issues with Tor.
-- [Make Tor Browser Portable](https://tb-manual.torproject.org/make-tor-portable/) - How to install Tor Browser onto removable media.
-- [Managing Identities](https://tb-manual.torproject.org/managing-identities/) - Learn how to control personally identifying information in Tor Browser.
+- [Known Issues](https://support.torproject.org/tor-browser/encountering-issues/known-issues/) - Issues with Tor.
+- [Make Tor Browser Portable](https://support.torproject.org/tor-browser/getting-started/making-tor-browser-portable/) - How to install Tor Browser onto removable media.
+- [Managing Identities](https://support.torproject.org/tor-browser/features/managing-identities/) - Learn how to control personally identifying information in Tor Browser.
 - [Mobile Tor](https://tb-manual.torproject.org/mobile-tor/) - Learn about Tor for mobile devices.
-- [Onion Services](https://tb-manual.torproject.org/onion-services/) - Services that are only accessible using Tor.
-- [Plugins, add-ons, and JavaScript](https://tb-manual.torproject.org/plugins/) - How Tor Browser handles add-ons, plugins, and JavaScript.
-- [Running Tor Browser](https://tb-manual.torproject.org/running-tor-browser/) - Learn how to use Tor Browser for the first time.
-- [Secure Connections](https://tb-manual.torproject.org/secure-connections/) - Learn how to protect your data using Tor Browser and HTTPS.
-- [Security Settings](https://tb-manual.torproject.org/security-settings/) - Configuring Tor Browser for security and usability.
-- [Support](https://tb-manual.torproject.org/support/) - How to get help, report a bug, or give feedback.
-- [Troubleshooting](https://tb-manual.torproject.org/troubleshooting/) - What to do if Tor Browser doesn't work properly.
-- [Uninstalling](https://tb-manual.torproject.org/uninstalling/) - How to remove Tor Browser from your system.
-- [Updating](https://tb-manual.torproject.org/updating/) - How to update Tor Browser.
+- [Onion Services](https://support.torproject.org/tor-browser/features/onion-services/) - Services that are only accessible using Tor.
+- [Plugins, add-ons, and JavaScript](https://support.torproject.org/tor-browser/features/plugins/) - How Tor Browser handles add-ons, plugins, and JavaScript.
+- [Running Tor Browser](https://support.torproject.org/tor-browser/getting-started/first-launch/) - Learn how to use Tor Browser for the first time.
+- [Secure Connections](https://support.torproject.org/tor-browser/features/secure-connections/) - Learn how to protect your data using Tor Browser and HTTPS.
+- [Security Settings](https://support.torproject.org/tor-browser/features/security-levels/) - Configuring Tor Browser for security and usability.
+- [Support](https://support.torproject.org/get-in-touch/user-support/) - How to get help, report a bug, or give feedback.
+- [Troubleshooting](https://support.torproject.org/tor-browser/encountering-issues/) - What to do if Tor Browser doesn't work properly.
+- [Uninstalling](https://support.torproject.org/tor-browser/getting-started/uninstalling/) - How to remove Tor Browser from your system.
+- [Updating](https://support.torproject.org/tor-browser/getting-started/updating/) - How to update Tor Browser.
 ## Applications
 ### Tails
 *A portable, Debian-based OS that runs from the RAM, leaving no trace. Uses Tor Browser as the primary browser.*
@@ -52,7 +52,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [About](https://www.torproject.org/about/history/)
 - [Community](https://community.torproject.org/)
 - [Donate](https://donate.torproject.org/)
-- [Download](https://www.torproject.org/download/)
+- [Download](https://download.torproject.org/)
 - [News](https://blog.torproject.org/)
 - [Support](https://support.torproject.org/)
 - Core Tor / Little-t-tor
@@ -118,7 +118,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [toriptabkes2](https://github.com/ruped24/toriptables2) - An anonymizer that sets up iptables and Tor to route all traffic through the Tor network.
 - [torps](https://github.com/torps/torps) - The Tor Path Simulator (TorPS) is a tool for efficiently simulating path selection in Tor.
 - [Torsocks](https://gitlab.torproject.org/tpo/core/torsocks/) - Allows you to use most applications safely with Tor.
-- [Tortilla](https://www.crowdstrike.com/resources/community-tools/tortilla-tool/) - Tool that securely, anonymously, and transparently routes all TCP/IP and DNS traffic through Tor.
+- [Tortilla](https://www.crowdstrike.com/en-us/resources/community-tools/tortilla-tool/) - Tool that securely, anonymously, and transparently routes all TCP/IP and DNS traffic through Tor.
 - [tun2tor](https://github.com/iCepa/tun2tor) - Rust library that creates a utun (userspace tunnel) interface, and connects it to a stream-based proxy.
 - [txtorcon](https://txtorcon.readthedocs.io/en/latest/) - An implementation of the control-spec for Tor using the Twisted networking library for Python.
 - [Vanguards](https://github.com/mikeperry-tor/vanguards) - This addon protects against guard discovery and related traffic analysis attacks.
@@ -173,6 +173,6 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [2025](https://blog.torproject.org/state-of-the-onion-2025/) - State of the Onion for the year 2025.
 - [2026](https://blog.torproject.org/event/state-of-the-onion-2026/) - State of the Onion for the year 2026.
 ## Whistleblowing
-- [GlobaLeaks](https://www.globaleaks.org/) - A free, open-source software enabling anyone to easily set up and maintain a secure whistleblowing platform.
+- [GlobaLeaks](https://globaleaks.org/) - A free, open-source software enabling anyone to easily set up and maintain a secure whistleblowing platform.
 - [SecureDrop](https://securedrop.org/) - An open-source whistleblower submission system that media organizations and NGOs can install to securely accept documents from anonymous sources.
 - [WikiLeaks](https://wikileaks.org/) - Specializes in the analysis and publication of large datasets of censored or otherwise restricted official materials involving war, spying, and corruption.
