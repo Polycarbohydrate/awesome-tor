@@ -22,11 +22,10 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Anti-fingerprinting](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) - How Tor Browser mitigates browser fingerprinting.
 - [Bridges & Circumvention](https://support.torproject.org/tor-browser/circumvention/) - What to do if the Tor network is blocked.
 - [Downloading](https://support.torproject.org/tor-browser/getting-started/downloading/) - How to download Tor Browser.
-- [Installation](https://tb-manual.torproject.org/installation/) - Installing Tor Browser.
+- [Installation](https://support.torproject.org/tor-browser/getting-started/installing/) - Installing Tor Browser.
 - [Known Issues](https://support.torproject.org/tor-browser/encountering-issues/known-issues/) - Issues with Tor.
 - [Make Tor Browser Portable](https://support.torproject.org/tor-browser/getting-started/making-tor-browser-portable/) - How to install Tor Browser onto removable media.
 - [Managing Identities](https://support.torproject.org/tor-browser/features/managing-identities/) - Learn how to control personally identifying information in Tor Browser.
-- [Mobile Tor](https://support.torproject.org/tor-browser/getting-started/installing/) - Install Tor mobile devices.
 - [Onion Services](https://support.torproject.org/tor-browser/features/onion-services/) - Services that are only accessible using Tor.
 - [Plugins, add-ons, and JavaScript](https://support.torproject.org/tor-browser/features/plugins/) - How Tor Browser handles add-ons, plugins, and JavaScript.
 - [Running Tor Browser](https://support.torproject.org/tor-browser/getting-started/first-launch/) - Learn how to use Tor Browser for the first time.
