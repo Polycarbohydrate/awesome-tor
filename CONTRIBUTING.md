@@ -21,7 +21,7 @@ Besides adding additional resources to this repository, there are many tasks I w
 
 The following files and folders are where contributions are encouraged:
 - `.github/ISSUE_TEMPLATE/` (all files in this)
-- `.github/standard-issue-template.md`
+- `.github/pull_request_template.md`
 - `CONTRIBUTING.md`
 - `README.md`
 
