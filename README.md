@@ -1,9 +1,9 @@
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 # [![awesome-tor-logo](https://github.com/Polycarbohydrate/awesome-tor/assets/169401794/d8c7415e-1874-49f5-a1c6-04b3a8aa689f)](https://www.torproject.org)
-> Awesome Tor is a curated list of resources, tools, and applications related to the Tor network.
+> Awesome Tor is a curated list of resources, tools, and applications related to The Tor Project.
 
 > [!NOTE]
-> This product is produced independently from the Tor® anonymity software and carries no guarantee from The Tor Project about quality, suitability or anything else.
+> This product is not endorsed or sponsored by, or affiliated with, the Tor Project..
 
 Tor is a free overlay network for enabling anonymous communication. Built on free and open-source software and more than seven thousand volunteer-operated relays worldwide, users can have their Internet traffic routed via a random path through the network.
 ## Contents
@@ -18,25 +18,23 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [State of the Onion](#state-of-the-onion)
 - [Whistleblowing](#whistleblowing)
 ## Official Manual
-- [About Tor Browser](https://tb-manual.torproject.org/about/) - Learn what Tor Browser can do to protect your privacy and anonymity.
-- [Anti-fingerprinting](https://tb-manual.torproject.org/anti-fingerprinting/) - How Tor Browser mitigates browser fingerprinting.
-- [Bridges](https://tb-manual.torproject.org/bridges/) - Most Pluggable Transports, such as obfs4, rely on the use of "bridge" relays.
-- [Circumvention](https://tb-manual.torproject.org/circumvention/) - What to do if the Tor network is blocked.
-- [Downloading](https://tb-manual.torproject.org/downloading/) - How to download Tor Browser.
-- [Installation](https://tb-manual.torproject.org/installation/) - Installing Tor Browser.
-- [Known Issues](https://tb-manual.torproject.org/known-issues/) - Issues with Tor.
-- [Make Tor Browser Portable](https://tb-manual.torproject.org/make-tor-portable/) - How to install Tor Browser onto removable media.
-- [Managing Identities](https://tb-manual.torproject.org/managing-identities/) - Learn how to control personally identifying information in Tor Browser.
-- [Mobile Tor](https://tb-manual.torproject.org/mobile-tor/) - Learn about Tor for mobile devices.
-- [Onion Services](https://tb-manual.torproject.org/onion-services/) - Services that are only accessible using Tor.
-- [Plugins, add-ons, and JavaScript](https://tb-manual.torproject.org/plugins/) - How Tor Browser handles add-ons, plugins, and JavaScript.
-- [Running Tor Browser](https://tb-manual.torproject.org/running-tor-browser/) - Learn how to use Tor Browser for the first time.
-- [Secure Connections](https://tb-manual.torproject.org/secure-connections/) - Learn how to protect your data using Tor Browser and HTTPS.
-- [Security Settings](https://tb-manual.torproject.org/security-settings/) - Configuring Tor Browser for security and usability.
-- [Support](https://tb-manual.torproject.org/support/) - How to get help, report a bug, or give feedback.
-- [Troubleshooting](https://tb-manual.torproject.org/troubleshooting/) - What to do if Tor Browser doesn't work properly.
-- [Uninstalling](https://tb-manual.torproject.org/uninstalling/) - How to remove Tor Browser from your system.
-- [Updating](https://tb-manual.torproject.org/updating/) - How to update Tor Browser.
+- [About Tor Browser](https://support.torproject.org/about-tor/) - Learn what Tor Browser can do to protect your privacy and anonymity.
+- [Anti-fingerprinting](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) - How Tor Browser mitigates browser fingerprinting.
+- [Bridges & Circumvention](https://support.torproject.org/tor-browser/circumvention/) - What to do if the Tor network is blocked.
+- [Downloading](https://support.torproject.org/tor-browser/getting-started/downloading/) - How to download Tor Browser.
+- [Installation](https://support.torproject.org/tor-browser/getting-started/installing/) - Installing Tor Browser.
+- [Known Issues](https://support.torproject.org/tor-browser/encountering-issues/known-issues/) - Issues with Tor.
+- [Make Tor Browser Portable](https://support.torproject.org/tor-browser/getting-started/making-tor-browser-portable/) - How to install Tor Browser onto removable media.
+- [Managing Identities](https://support.torproject.org/tor-browser/features/managing-identities/) - Learn how to control personally identifying information in Tor Browser.
+- [Onion Services](https://support.torproject.org/tor-browser/features/onion-services/) - Services that are only accessible using Tor.
+- [Plugins, add-ons, and JavaScript](https://support.torproject.org/tor-browser/features/plugins/) - How Tor Browser handles add-ons, plugins, and JavaScript.
+- [Running Tor Browser](https://support.torproject.org/tor-browser/getting-started/first-launch/) - Learn how to use Tor Browser for the first time.
+- [Secure Connections](https://support.torproject.org/tor-browser/features/secure-connections/) - Learn how to protect your data using Tor Browser and HTTPS.
+- [Security Settings](https://support.torproject.org/tor-browser/features/security-levels/) - Configuring Tor Browser for security and usability.
+- [Support](https://support.torproject.org/get-in-touch/user-support/) - How to get help, report a bug, or give feedback.
+- [Troubleshooting](https://support.torproject.org/tor-browser/encountering-issues/) - What to do if Tor Browser doesn't work properly.
+- [Uninstalling](https://support.torproject.org/tor-browser/getting-started/uninstalling/) - How to remove Tor Browser from your system.
+- [Updating](https://support.torproject.org/tor-browser/getting-started/updating/) - How to update Tor Browser.
 ## Applications
 ### Tails
 *A portable, Debian-based OS that runs from the RAM, leaving no trace. Uses Tor Browser as the primary browser.*
@@ -50,9 +48,9 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 ### Tor / Tor Browser
 *Open-source web browser that enables anonymous communication by directing internet traffic through a free, worldwide, volunteer, overlay network to conceal location and usage from anyone conducting network surveillance or traffic analysis.*
 - [About](https://www.torproject.org/about/history/)
-- [Commmunity](https://community.torproject.org/)
+- [Community](https://community.torproject.org/)
 - [Donate](https://donate.torproject.org/)
-- [Download](https://www.torproject.org/download/)
+- [Download](https://download.torproject.org/)
 - [News](https://blog.torproject.org/)
 - [Support](https://support.torproject.org/)
 - Core Tor / Little-t-tor
@@ -80,13 +78,13 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [nyx](https://nyx.torproject.org/) - CLI interface which includes detailed real-time information about your relay.
 - [offensive-tor-toolkit](https://github.com/atorrescogollo/offensive-tor-toolkit) - Bind/Reverse Shells, SOCKS, etc over Tor in Go.
 - [onion-grater](https://github.com/Whonix/onion-grater) - Whitelisting filter for dangerous Tor control protocol commands.
-- [Onionbalance](https://onionbalance.readthedocs.io/en/latest/) - A way to load balance onion services across multiple backend Tor instances.
+- [Onionbalance](https://onionservices.torproject.org/apps/base/onionbalance/) - A way to load balance onion services across multiple backend Tor instances.
 - [Onionoo](https://metrics.torproject.org/onionoo.html) - A web-based protocol to learn about currently running Tor relays and bridges.
 - [OnionScan](https://onionscan.org/) - Help operators of hidden services find and fix operational security issues with their services.
 - [OnionShare](https://onionshare.org/) - Anonymously share files, host website, and chat using the Tor network.
 - [OONI](https://ooni.org/) - Test the blocking of websites and apps. Measure the speed and performance of your network.
 - [Orbot](https://guardianproject.info/apps/org.torproject.android/) - Tor on Android.
-- [Orfox](https://guardianproject.info/apps/info.guardianproject.orfox/) - Modified Tor browser for Android. Requires Orbot.
+- [Orfox](https://web.archive.org/web/20261020203128/https://guardianproject.info/apps/info.guardianproject.orfox/) - Modified Tor browser for Android. Requires Orbot.
 - [php-torcontrol](https://github.com/dunglas/php-torcontrol) - TorControl is a PHP library to control a Tor server.
 - [Relay Search](https://metrics.torproject.org/rs.html) - Easy way to search for information about relays.
 - [Resilum Core](https://github.com/Resilum/resilum-core) - Multi-transport Reticulum node in Rust that carries mesh links over Tor through an external daemon or an embedded client.
@@ -98,7 +96,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [StegoTorus](https://github.com/SRI-CSL/stegotorus) - A Camouflage Proxy for the Tor Anonymity System.
 - [Stem](https://stem.torproject.org/) - A Python controller library for Tor.
 - [Stormy](https://github.com/glamrock/stormy) - A wizard that helps people create Tor Onion Services with just a few clicks.
-- [Tallow](https://github.com/basil00/TorWall) - A program that redirects all outbound traffic from a Windows machine via the Tor anonymity network.
+- [Tallow](https://github.com/basil00/Tallow) - A program that redirects all outbound traffic from a Windows machine via the Tor anonymity network.
 - [Tor Metrics](https://metrics.torproject.org/) - Adjustable graphs to visualize the statistics of Tor.
 - [tor_box](https://github.com/CMoncur/tor_box) - An all-inclusive Tor configuration for Raspberry Pi, that serves as a relay and personal Tor network.
 - [Tor_Onion_Proxy](https://github.com/thaliproject/Tor_Onion_Proxy_Library) - Provides a .JAR and an .AAR file for embedding Tor into a Java or Android Program.
@@ -111,28 +109,28 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [tor.rb](https://github.com/dryruby/tor.rb) - This is a Ruby library for interacting with the Tor anonymity network.
 - [Tor2web](https://github.com/tor2web/Tor2web) - HTTP proxy software that enables access to Tor Hidden Services through common web browsers.
 - [TorBot](https://github.com/DedSecInside/TorBot) - Onion site crawler for data collection.
-- [TorChat-Mac](https://github.com/javerous/TorChat-Mac) - macOS native TorChat client.
+- [TorChat-Mac](https://codeberg.org/javerous/TorChat-Mac) - macOS native TorChat client.
 - [TorChat](https://github.com/prof7bit/TorChat) - Decentralized anonymous instant messenger on top of Tor Hidden Services.
 - [TorCheck](https://check.torproject.org/) - Determines if a visitor is using Tor or not.
 - [torDDoS](https://github.com/r3nt0n/torDDoS) - A Python tool to automatize DDoS attacks on a website from the Tor network.
 - [toriptabkes2](https://github.com/ruped24/toriptables2) - An anonymizer that sets up iptables and Tor to route all traffic through the Tor network.
 - [torps](https://github.com/torps/torps) - The Tor Path Simulator (TorPS) is a tool for efficiently simulating path selection in Tor.
 - [Torsocks](https://gitlab.torproject.org/tpo/core/torsocks/) - Allows you to use most applications safely with Tor.
-- [Tortilla](https://www.crowdstrike.com/resources/community-tools/tortilla-tool/) - Tool that securely, anonymously, and transparently routes all TCP/IP and DNS traffic through Tor.
+- [Tortilla](https://www.crowdstrike.com/en-us/resources/community-tools/tortilla-tool/) - Tool that securely, anonymously, and transparently routes all TCP/IP and DNS traffic through Tor.
 - [tun2tor](https://github.com/iCepa/tun2tor) - Rust library that creates a utun (userspace tunnel) interface, and connects it to a stream-based proxy.
 - [txtorcon](https://txtorcon.readthedocs.io/en/latest/) - An implementation of the control-spec for Tor using the Twisted networking library for Python.
 - [Vanguards](https://github.com/mikeperry-tor/vanguards) - This addon protects against guard discovery and related traffic analysis attacks.
 - [Whonix](https://www.whonix.org/) - OS designed for advanced security and privacy using the desktop-wide use of the Tor network.
-- [ZeroNet](https://zeronet.io/) - Free and uncensorable websites, using Bitcoin cryptography, the BitTorrent network, and Tor support.
+- [ZeroNet](https://github.com/hellozeronet/zeronet) - Free and uncensorable websites, using Bitcoin cryptography, the BitTorrent network, and Tor support.
 ## Bridges
 - [BridgeDB](https://pythonhosted.org/bridgedb/) - A collection of backend servers used to distribute Tor Bridges.
 - [Conjure](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/conjure) - An anti-censorship tool in the refraction networking (a.k.a. decoy routing) lineage of circumvention systems.
 - [Flash Proxies](https://crypto.stanford.edu/flashproxy/) - Outdated and deprecated bridge type. It is a miniature proxy that runs in a web browser.
-- [fteproxy](https://fteproxy.org/) - Outdated and deprecated bridge type. Tor traffic resembles plain HTTP. The name stands for "Format-Transforming Encryption."
-- [meek](https://support.torproject.org/glossary/meek/) - These pluggable transports make it look like you are browsing a major website instead of using Tor.
+- [fteproxy](https://github.com/kpdyer/fteproxy) - Outdated and deprecated bridge type. Tor traffic resembles plain HTTP. The name stands for "Format-Transforming Encryption."
+- [meek](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/meek) - These pluggable transports make it look like you are browsing a major website instead of using Tor.
 - [obsf2](https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/trac/-/issues/10314) - Outdated and deprecated bridge type. Predecessor of obsf3.
-- [obsf3](https://support.torproject.org/glossary/obfs3/) - Outdated and deprecated bridge type. Predecessor of obsf4.
-- [obsf4](https://support.torproject.org/glossary/obfs4/) - A pluggable transport that makes Tor traffic look random and also prevents censors from finding bridges by Internet scanning.
+- [obsf3](https://web.archive.org/web/20250810131146/https://support.torproject.org/glossary/obfs3/) - Outdated and deprecated bridge type. Predecessor of obsf4.
+- [obsf4](https://web.archive.org/web/20250719171205/https://support.torproject.org/glossary/obfs4/) - A pluggable transport that makes Tor traffic look random and also prevents censors from finding bridges by Internet scanning.
 - [Private Bridges](https://bridges.torproject.org/) - Go to `I need an alternative way of getting bridges!` section. Follow the instructions.
 - [ScrambleSuit](https://github.com/NullHypothesis/scramblesuit) - Outdated and deprecated bridge type. A pluggable transport protocol for obfsproxy. It is written in pure Python.
 - [Snowflake](https://snowflake.torproject.org/) - Making your internet activity appear as though you're using the internet for a regular video or voice call.
@@ -152,7 +150,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Protocol Misidentification Made Easy with Format-Transforming Encryption](https://kpdyer.com/publications/ccs2013-fte.pdf) - How FTE worked.
 - [Russia Passes Bill Banning Tor](https://www.themoscowtimes.com/2021/12/08/russia-blocks-tor-anonymity-service-a75760) - Article about Russia banning VPNs and Tor.
 - [Scaling Tor hidden services](https://www.benthamsgaze.org/2015/11/17/scaling-tor-hidden-services/) - How to scale hidden services.
-- [ScrambleSuit: A Polymorph Network Protocol to Circumvent Censorship](http://arxiv.org/pdf/1305.3199) - How ScrambleSuit worked.
+- [ScrambleSuit: A Polymorph Network Protocol to Circumvent Censorship](https://arxiv.org/pdf/1305.3199) - How ScrambleSuit worked.
 - [Snowden Revelations](https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded) - The Snowden Revelations explained.
 - [State of the Onion - 2023](https://blog.torproject.org/event/state-of-the-onion-2023/) - Tor Project's annual virtual event where we share updates from teams and the community, highlighting their work and the impact it has made across the globe during the year.
 - [StegoTorus: A Camouflage Proxy for the Tor Anonymity System](https://www.freehaven.net/anonbib/cache/ccs2012-stegotorus.pdf) - A paper on how StegoTorus works.
@@ -173,6 +171,6 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [2025](https://blog.torproject.org/state-of-the-onion-2025/) - State of the Onion for the year 2025.
 - [2026](https://blog.torproject.org/event/state-of-the-onion-2026/) - State of the Onion for the year 2026.
 ## Whistleblowing
-- [GlobaLeaks](https://www.globaleaks.org/) - A free, open-source software enabling anyone to easily set up and maintain a secure whistleblowing platform.
+- [GlobaLeaks](https://globaleaks.org/) - A free, open-source software enabling anyone to easily set up and maintain a secure whistleblowing platform.
 - [SecureDrop](https://securedrop.org/) - An open-source whistleblower submission system that media organizations and NGOs can install to securely accept documents from anonymous sources.
 - [WikiLeaks](https://wikileaks.org/) - Specializes in the analysis and publication of large datasets of censored or otherwise restricted official materials involving war, spying, and corruption.

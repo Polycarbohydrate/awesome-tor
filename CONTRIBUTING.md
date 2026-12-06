@@ -6,15 +6,15 @@ Guidelines to follow:
 2. It must not be generated/created **entirely** by AI. AI assisted tools/projects will be accepted on a case-by-case basis. For example, a project with multilingual translations done by AI is fine when the majority of the original work is human made.  
 3. The resource must be of general interest. Adding a GitHub repository of a 20 line python program that scrapes torproject.org will be rejected. The addition must have some value.
 5. If adding a GitHub, GitLab, Codeberg, etc. make sure the repository is not archived. Exceptions are made for relatively big or important projects.
-6. If you are adding multiple projects, please create a seperate pull request for each one.
-7. Make sure all of your spelling and grammer in the commit is correct; adhere to standard English conventions.
+6. If you are adding multiple projects, please create a separate pull request for each one.
+7. Make sure all of your spelling and grammar in the commit is correct; adhere to standard English conventions.
 8. The pull request title should be in the format of: `Add [RESOURCE-NAME]`
 9. Please use the pull request template.
 10. Wait patiently for me to review the pull request. I will respond to the pull request in under one week (typically under 48 hours).
 ## Other contributions
 Besides adding additional resources to this repository, there are many tasks I would greatly appreciate help with:
 - Checking for dead links
-- Checking for incorrect spelling and/or changing grammer in descriptions/links
+- Checking for incorrect spelling and/or changing grammar in descriptions/links
 - Checking for the issues listed in SECURITY.md
 - Fixing the ordering of links/sections
 - Updating information
@@ -40,7 +40,7 @@ There is a pull request template for adding resources to this repository. Please
 
 For all other contributions, you may delete the content of the template and start from scratch.
 ## FAQs
-Most questions you may have with GitHub can be resolved with the [GitHub Docs](https://docs.github.com/).
+Most questions you may have with GitHub can be resolved with the [GitHub Docs](https://docs.github.com/en).
 ### How do I know if my addition to the list will be a good fit for _Awesome Tor_?
 Look through the resources currently listed in the repository to get a feel for what is likely to be accepted. If unsure, make a pull request and/or issue. It is very likely it will be accepted!
 ### In the templates, how do I mark a task list complete?
