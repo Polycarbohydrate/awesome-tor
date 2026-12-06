@@ -1,11 +1,9 @@
 name: Links
 on:
-  pull_request:
-    branches: [main]
   repository_dispatch:
   workflow_dispatch:
   schedule:
-    - cron: "00 22 * * *"
+    - cron: "00 17 * * *"
 jobs:
   linkChecker:
     runs-on: ubuntu-latest
