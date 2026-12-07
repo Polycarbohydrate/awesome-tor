@@ -43,7 +43,7 @@ All papers listed are linked with their [DOI](https://www.doi.org/the-identifier
 - [Updating](https://support.torproject.org/tor-browser/getting-started/updating/) - How to update Tor Browser.
 ## Applications
 ### Tails
-*A portable, Debian-based OS that runs from the RAM, leaving no trace. Uses Tor Browser as the primary browser.*
+_A portable, Debian-based OS that runs from the RAM, leaving no trace. Uses Tor Browser as the primary browser._
 - [Contribute](https://tails.net/contribute/index.en.html)
 - [Documentation](https://tails.net/doc/index.en.html)
 - [Download](https://tails.net/install/index.en.html)
@@ -52,7 +52,7 @@ All papers listed are linked with their [DOI](https://www.doi.org/the-identifier
 - [News](https://tails.net/news/index.en.html)
 - [Support](https://tails.net/support/index.en.html)
 ### Tor / Tor Browser
-*Open-source web browser that enables anonymous communication by directing internet traffic through a free, worldwide, volunteer, overlay network to conceal location and usage from anyone conducting network surveillance or traffic analysis.*
+_Open-source web browser that enables anonymous communication by directing internet traffic through a free, worldwide, volunteer, overlay network to conceal location and usage from anyone conducting network surveillance or traffic analysis._
 - [About](https://www.torproject.org/about/history/)
 - [Community](https://community.torproject.org/)
 - [Donate](https://donate.torproject.org/)
