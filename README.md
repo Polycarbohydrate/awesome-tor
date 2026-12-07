@@ -7,6 +7,7 @@
 
 Tor is a free overlay network for enabling anonymous communication. Built on free and open-source software and more than seven thousand volunteer-operated relays worldwide, users can have their Internet traffic routed via a random path through the network.
 ## Contents
+- [About Contents](#about-contents)
 - [Official Manual](#official-manual)
 - [Applications](#applications)
   - [Tails](#tails)
@@ -14,9 +15,14 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
   - [Other applications](#other-applications)
 - [Bridges](#bridges)
 - [Learning Resources](#learning-resources)
+- [Papers](#papers)
 - [Public reception, Impact, News, and Legislation](#public-reception-impact-news-and-legislation)
 - [State of the Onion](#state-of-the-onion)
 - [Whistleblowing](#whistleblowing)
+## About Contents
+_Under construction..._
+### Papers
+All papers listed are linked with their [DOI](https://www.doi.org/the-identifier/what-is-a-doi/). Papers that do not have a DOI are located in _Learning Resources_. Citations are done in IEEE format.
 ## Official Manual
 - [About Tor Browser](https://support.torproject.org/about-tor/) - Learn what Tor Browser can do to protect your privacy and anonymity.
 - [Anti-fingerprinting](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) - How Tor Browser mitigates browser fingerprinting.
@@ -136,7 +142,9 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Snowflake](https://snowflake.torproject.org/) - Making your internet activity appear as though you're using the internet for a regular video or voice call.
 - [Webtunnel](https://blog.torproject.org/introducing-webtunnel-evading-censorship-by-hiding-in-plain-sight/) - A censorship-resistant pluggable transport designed to mimic encrypted web traffic (HTTPS) inspired by HTTPT.
 ## Learning Resources
-- [Onion Routing Anatomy (Anatomia di Tor)](https://github.com/aleff-github/onion-routing-anatomy) - Free, open-source technical book on Tor internals with 20 reproducible laboratories on a private network. Developed with substantial AI contributions under human direction, without independent expert review. Includes AI-translated editions, including Russian, not independently checked by native speakers.
+_Under construction..._
+## Papers
+- [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) - A. F. Greco, Anatomia di Tor — Il protocollo dell'anonimato, byte per byte, 1st ed. Zenodo, 2026, p. 298. doi: 10.5281/zenodo.24207180.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
