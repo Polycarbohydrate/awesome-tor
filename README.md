@@ -83,6 +83,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [OnionScan](https://onionscan.org/) - Help operators of hidden services find and fix operational security issues with their services.
 - [OnionShare](https://onionshare.org/) - Anonymously share files, host website, and chat using the Tor network.
 - [OONI](https://ooni.org/) - Test the blocking of websites and apps. Measure the speed and performance of your network.
+- [Open .onion sites from a remote browser on a host you run](https://browserbox.io/guides/open-onion-sites-isolated-remote-browser) - Guide to running Chromium on a server you operate with its own traffic routed through Tor (BrowserBox `--anonymize`), so onion pages never execute on the analyst's device; lists what it does not cover.
 - [Orbot](https://guardianproject.info/apps/org.torproject.android/) - Tor on Android.
 - [Orfox](https://web.archive.org/web/20261020203128/https://guardianproject.info/apps/info.guardianproject.orfox/) - Modified Tor browser for Android. Requires Orbot.
 - [php-torcontrol](https://github.com/dunglas/php-torcontrol) - TorControl is a PHP library to control a Tor server.
