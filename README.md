@@ -144,7 +144,7 @@ _Open-source web browser that enables anonymous communication by directing inter
 ## Learning Resources
 _Under construction..._
 ## Papers
-- [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [[English]](https://doi.org/10.5281/zenodo.24207675) - A free, open-source technical book about the Tor protocol, written in Italian.
+- [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [(English)](https://doi.org/10.5281/zenodo.24207675) - A free, open-source technical book about the Tor protocol, written in Italian.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
