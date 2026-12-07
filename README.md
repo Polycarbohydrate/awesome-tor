@@ -137,6 +137,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Webtunnel](https://blog.torproject.org/introducing-webtunnel-evading-censorship-by-hiding-in-plain-sight/) - A censorship-resistant pluggable transport designed to mimic encrypted web traffic (HTTPS) inspired by HTTPT.
 ## Learning Resources
 - [Onion Routing Anatomy (Anatomia di Tor)](https://github.com/aleff-github/onion-routing-anatomy) - Free, open-source technical book on Tor internals with 20 reproducible laboratories on a private network. Developed with substantial AI contributions under human direction, without independent expert review. Includes AI-translated editions, including Russian, not independently checked by native speakers.
+- [Open .onion sites from a remote browser on a host you run](https://browserbox.io/guides/open-onion-sites-isolated-remote-browser) - Guide to running Chromium on a server you operate with its own traffic routed through Tor (BrowserBox `--anonymize`), so onion pages never execute on the analyst's device; lists what it does not cover.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
