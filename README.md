@@ -146,6 +146,8 @@ _Under construction..._
 ## Papers
 ### 2026
 - [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [(English Version)](https://doi.org/10.5281/zenodo.24207675) - A free, open-source technical book about the Tor protocol, written in Italian.
+### 2024
+- [Investigating child sexual abuse material availability, searches, and users on the anonymous Tor network for a public health intervention strategy](https://doi.org/10.1038/s41598-024-58346-7) - Nature paper presents data collected on CSAM availability through onion services and statistics on CSAM users.
 ### 2022
 - [ShorTor: Improving Tor Network Latency via Multi-hop Overlay Routing](https://doi.org/10.1109/SP46214.2022.9833619) - IEEE paper on ShorTor, a protocol for reducing latency on the Tor network.
 ### 2021
@@ -154,13 +156,18 @@ _Under construction..._
 - [Critical traffic analysis on the tor network](https://doi.org/10.1145/3407023.3409180) - ACM paper which describes a method to deanonymize any hidden service on Tor based on traffic analysis.
 - [The potential harms of the Tor anonymity network cluster disproportionately in free countries](https://doi.org/10.1073/pnas.2011893117) - PNAS paper reviews the behaviors of Tor users in "free" compared to "not free" countries.
 ### 2019
+- [Peel the onion: Recognition of Android apps behind the Tor Network](https://doi.org/10.48550/arXiv.1901.04434) - arXiv paper that presents a Proof-of-Concept and methodology for deanonymization attacks on Android devices through network traffic analysis.
 - [Spiders like Onions: on the Network of Tor Hidden Services](https://doi.org/10.1145/3308558.3313687) - ACM paper that aims to understand the topology of the Tor Hidden Services graph through extensive crawling.
 ### 2018
+- [Shedding Light on the Dark Corners of the Internet: A Survey of Tor Research](https://doi.org/10.48550/arXiv.1803.02816) - arXiv paper that summarizes, analyzes, classifies, and quantifies 26 years of research on the Tor network.
 - [Uncovering Tor: An Examination of the Network Structure](https://doi.org/10.1155/2018/4231326) - Hindawi paper that focuses on the network structures created between websites via hyperlinks to have insight into how virtual communities form on a network.
 ### 2017
 - [Waterfilling: Balancing the Tor network with maximum diversity](https://doi.org/10.1515/popets-2017-0013) - PoPETs article presenting the Waterfilling circuit selection method, which was designed in order to mitigate the risks of a successful end-to-end traffic correlation attack.
 ### 2016
+- [ABRA CADABRA: Magically Increasing Network Utilization in Tor by Avoiding Bottlenecks](https://doi.org/10.1145/2994620.2994630) - ACM paper on ABRA (Avoiding Bottleneck Relay Algorithm), which can be used to allow some coordination between clients and relays with the aim of increasing network utilization.
 - [Performance and Security Improvements for Tor: A Survey](https://doi.org/10.1145/2946802) - ACM paper on the design weaknesses and challenges facing the Tor network as well as unresolved issues.
+## 2015
+- [A Model for Detecting Tor Encrypted Traffic using Supervised Machine Learning](https://doi.org/10.5815/ijcnis.2015.07.02) - IJCNIS paper that uses supervised machine learning algorithms to allow a local observer to fingerprint top 100 sites on Alexa.
 ### 2015
 - [Defending Tor from Network Adversaries: A Case Study of Network Path Prediction](https://doi.org/10.48550/arXiv.1410.1823) - arXiv paper that aims to determine whether network path prediction techniques provide an accurate picture of the threat from such adversaries, and whether they can be used to avoid this threat.
 ## Public reception, Impact, News, and Legislation
