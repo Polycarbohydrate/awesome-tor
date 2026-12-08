@@ -15,7 +15,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
   - [Other applications](#other-applications)
 - [Bridges](#bridges)
 - [Learning Resources](#learning-resources)
-- [Papers](#papers)
+- [Papers](#papers-1)
 - [Public reception, Impact, News, and Legislation](#public-reception-impact-news-and-legislation)
 - [State of the Onion](#state-of-the-onion)
 - [Whistleblowing](#whistleblowing)
@@ -144,12 +144,25 @@ _Open-source web browser that enables anonymous communication by directing inter
 ## Learning Resources
 _Under construction..._
 ## Papers
-- [Critical traffic analysis on the tor network](https://doi.org/10.1145/3407023.3409180) - 2020 ACM paper which describes a method to deanonymize any hidden service on Tor based on traffic analysis.
-- [De-Anonymisation Attacks on Tor: A Survey](https://doi.org/10.1109/COMST.2021.3093615) - 2021 IEEE paper on known Tor attacks, techniques for the de-anonymization of Tor users and hidden services, and improvements to the Tor framework that help prevent the surveyed de-anonymization attacks.
-- [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [(English Version)](https://doi.org/10.5281/zenodo.24207675) - 2026 free, open-source technical book about the Tor protocol, written in Italian.
-- [Performance and Security Improvements for Tor: A Survey](https://doi.org/10.1145/2946802) - 2016 ACM paper on the design weaknesses and challenges facing the Tor network as well as unresolved issues.
-- [The potential harms of the Tor anonymity network cluster disproportionately in free countries](https://doi.org/10.1073/pnas.2011893117) - 2020 PNAS paper reviews the behaviors of Tor users in "free" compared to "not free" countries.
-- [Uncovering Tor: An Examination of the Network Structure](https://doi.org/10.1155/2018/4231326) - 2018 Hindawi paper that focuses on the network structures created between websites via hyperlinks to have insight into how virtual communities form on a network.
+### 2026
+- [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [(English Version)](https://doi.org/10.5281/zenodo.24207675) - A free, open-source technical book about the Tor protocol, written in Italian.
+### 2022
+- [ShorTor: Improving Tor Network Latency via Multi-hop Overlay Routing](https://doi.org/10.1109/SP46214.2022.9833619) - IEEE paper on ShorTor, a protocol for reducing latency on the Tor network.
+### 2021
+- [De-Anonymisation Attacks on Tor: A Survey](https://doi.org/10.1109/COMST.2021.3093615) - IEEE paper on known Tor attacks, techniques for the de-anonymization of Tor users and hidden services, and improvements to the Tor framework that help prevent the surveyed de-anonymization attacks.
+### 2020
+- [Critical traffic analysis on the tor network](https://doi.org/10.1145/3407023.3409180) - ACM paper which describes a method to deanonymize any hidden service on Tor based on traffic analysis.
+- [The potential harms of the Tor anonymity network cluster disproportionately in free countries](https://doi.org/10.1073/pnas.2011893117) - PNAS paper reviews the behaviors of Tor users in "free" compared to "not free" countries.
+### 2019
+- [Spiders like Onions: on the Network of Tor Hidden Services](https://doi.org/10.1145/3308558.3313687) - ACM paper that aims to understand the topology of the Tor Hidden Services graph through extensive crawling.
+### 2018
+- [Uncovering Tor: An Examination of the Network Structure](https://doi.org/10.1155/2018/4231326) - Hindawi paper that focuses on the network structures created between websites via hyperlinks to have insight into how virtual communities form on a network.
+### 2017
+- [Waterfilling: Balancing the Tor network with maximum diversity](https://doi.org/10.1515/popets-2017-0013) - PoPETs article presenting the Waterfilling circuit selection method, which was designed in order to mitigate the risks of a successful end-to-end traffic correlation attack.
+### 2016
+- [Performance and Security Improvements for Tor: A Survey](https://doi.org/10.1145/2946802) - ACM paper on the design weaknesses and challenges facing the Tor network as well as unresolved issues.
+### 2015
+- [Defending Tor from Network Adversaries: A Case Study of Network Path Prediction](https://doi.org/10.48550/arXiv.1410.1823) - arXiv paper that aims to determine whether network path prediction techniques provide an accurate picture of the threat from such adversaries, and whether they can be used to avoid this threat.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
@@ -175,14 +188,14 @@ _Under construction..._
 - [Understanding The Onion Router in 2024](https://www.privacyjournal.net/privacy/tor-network/) - Explains what Tor is; update for 2024.
 - [What is Tor?](https://www.amnesty.org/en/latest/campaigns/2024/02/what-is-tor-and-how-does-it-advance-human-rights/) - Gives a very good explanation for Tor, Onion Services, and how it promotes human rights.
 ## State of the Onion
-- [2019](https://www.youtube.com/watch?v=W0NR6M_08oM) - State of the Onion for the year 2019.
-- [2020](https://blog.torproject.org/state-of-the-onion-2020/) - State of the Onion for the year 2020.
-- [2021](https://blog.torproject.org/state-of-the-onion-2021/) - State of the Onion for the year 2021.
-- [2022](https://blog.torproject.org/state-of-the-onion-2022/) - State of the Onion for the year 2022.
-- [2023](https://blog.torproject.org/state-of-the-onion-2023/) - State of the Onion for the year 2023.
-- [2024](https://blog.torproject.org/state-of-the-onion-2024/) - State of the Onion for the year 2024.
-- [2025](https://blog.torproject.org/state-of-the-onion-2025/) - State of the Onion for the year 2025.
 - [2026](https://blog.torproject.org/event/state-of-the-onion-2026/) - State of the Onion for the year 2026.
+- [2025](https://blog.torproject.org/state-of-the-onion-2025/) - State of the Onion for the year 2025.
+- [2024](https://blog.torproject.org/state-of-the-onion-2024/) - State of the Onion for the year 2024.
+- [2023](https://blog.torproject.org/state-of-the-onion-2023/) - State of the Onion for the year 2023.
+- [2022](https://blog.torproject.org/state-of-the-onion-2022/) - State of the Onion for the year 2022.
+- [2021](https://blog.torproject.org/state-of-the-onion-2021/) - State of the Onion for the year 2021.
+- [2020](https://blog.torproject.org/state-of-the-onion-2020/) - State of the Onion for the year 2020.
+- [2019](https://www.youtube.com/watch?v=W0NR6M_08oM) - State of the Onion for the year 2019.
 ## Whistleblowing
 - [GlobaLeaks](https://globaleaks.org/) - A free, open-source software enabling anyone to easily set up and maintain a secure whistleblowing platform.
 - [SecureDrop](https://securedrop.org/) - An open-source whistleblower submission system that media organizations and NGOs can install to securely accept documents from anonymous sources.
