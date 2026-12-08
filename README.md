@@ -165,10 +165,18 @@ _Under construction..._
 - [Waterfilling: Balancing the Tor network with maximum diversity](https://doi.org/10.1515/popets-2017-0013) - PoPETs article presenting the Waterfilling circuit selection method, which was designed in order to mitigate the risks of a successful end-to-end traffic correlation attack.
 ### 2016
 - [ABRA CADABRA: Magically Increasing Network Utilization in Tor by Avoiding Bottlenecks](https://doi.org/10.1145/2994620.2994630) - ACM paper on ABRA (Avoiding Bottleneck Relay Algorithm), which can be used to allow some coordination between clients and relays with the aim of increasing network utilization.
+- [Honey Onions: a Framework for Characterizing and Identifying Misbehaving Tor HSDirs](https://doi.org/10.48550/arXiv.1610.06140) - arXiv paper on a framework to detect misbehaving Tor relays with HSDir capability.
 - [Performance and Security Improvements for Tor: A Survey](https://doi.org/10.1145/2946802) - ACM paper on the design weaknesses and challenges facing the Tor network as well as unresolved issues.
 ### 2015
 - [A Model for Detecting Tor Encrypted Traffic using Supervised Machine Learning](https://doi.org/10.5815/ijcnis.2015.07.02) - IJCNIS paper that uses supervised machine learning algorithms to allow a local observer to fingerprint top 100 sites on Alexa.
 - [Defending Tor from Network Adversaries: A Case Study of Network Path Prediction](https://doi.org/10.48550/arXiv.1410.1823) - arXiv paper that aims to determine whether network path prediction techniques provide an accurate picture of the threat from such adversaries, and whether they can be used to avoid this threat.
+### 2013
+- [ScrambleSuit: A Polymorphic Network Protocol to Circumvent Censorship](https://doi.org/10.1145/2517840.2517856) - ACM paper that proposes a thin protocol layer above TCP whose purpose is to obfuscate the transported application data.
+- [The Parrot is Dead: Observing Unobservable Network Communications](https://doi.org/10.1109/SP.2013.14) - IEE paper which asserts censorship-resistant systems that try to hide through imitation of legitimate traffic is a flawed approach. 
+### 2010
+- [How much anonymity does network latency leak?](https://doi.org/10.1145/1698750.1698753) - ACM paper that presents two attacks on low-latency anonymity schemes - the Tor network and the MultiProxy proxy aggregator service.
+### 2009
+- [Performance Measurements of Tor Hidden Services in Low-Bandwidth Access Networks](https://doi.org/10.1007/978-3-642-01957-9_20) - ACNS paper that measures and analyzes the bootstrapping client processes and different sub-steps of the Tor hidden service protocol under the influence of low-bandwidth access networks.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
