@@ -166,9 +166,8 @@ _Under construction..._
 ### 2016
 - [ABRA CADABRA: Magically Increasing Network Utilization in Tor by Avoiding Bottlenecks](https://doi.org/10.1145/2994620.2994630) - ACM paper on ABRA (Avoiding Bottleneck Relay Algorithm), which can be used to allow some coordination between clients and relays with the aim of increasing network utilization.
 - [Performance and Security Improvements for Tor: A Survey](https://doi.org/10.1145/2946802) - ACM paper on the design weaknesses and challenges facing the Tor network as well as unresolved issues.
-## 2015
-- [A Model for Detecting Tor Encrypted Traffic using Supervised Machine Learning](https://doi.org/10.5815/ijcnis.2015.07.02) - IJCNIS paper that uses supervised machine learning algorithms to allow a local observer to fingerprint top 100 sites on Alexa.
 ### 2015
+- [A Model for Detecting Tor Encrypted Traffic using Supervised Machine Learning](https://doi.org/10.5815/ijcnis.2015.07.02) - IJCNIS paper that uses supervised machine learning algorithms to allow a local observer to fingerprint top 100 sites on Alexa.
 - [Defending Tor from Network Adversaries: A Case Study of Network Path Prediction](https://doi.org/10.48550/arXiv.1410.1823) - arXiv paper that aims to determine whether network path prediction techniques provide an accurate picture of the threat from such adversaries, and whether they can be used to avoid this threat.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
