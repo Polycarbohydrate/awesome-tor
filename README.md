@@ -148,6 +148,7 @@ _Under construction..._
 - [De-Anonymisation Attacks on Tor: A Survey](https://doi.org/10.1109/COMST.2021.3093615) - 2021 IEEE paper on known Tor attacks, techniques for the de-anonymization of Tor users and hidden services, and improvements to the Tor framework that help prevent the surveyed de-anonymization attacks.
 - [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [(English Version)](https://doi.org/10.5281/zenodo.24207675) - 2026 free, open-source technical book about the Tor protocol, written in Italian.
 - [Performance and Security Improvements for Tor: A Survey](https://doi.org/10.1145/2946802) - 2016 ACM paper on the design weaknesses and challenges facing the Tor network as well as unresolved issues.
+- [The potential harms of the Tor anonymity network cluster disproportionately in free countries](https://doi.org/10.1073/pnas.2011893117) - 2020 PNAS paper reviews the behaviors of Tor users in "free" compared to "not free" countries.
 - [Uncovering Tor: An Examination of the Network Structure](https://doi.org/10.1155/2018/4231326) - 2018 Hindawi paper that focuses on the network structures created between websites via hyperlinks to have insight into how virtual communities form on a network.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
