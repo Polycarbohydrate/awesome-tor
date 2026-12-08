@@ -144,9 +144,11 @@ _Open-source web browser that enables anonymous communication by directing inter
 ## Learning Resources
 _Under construction..._
 ## Papers
+- [Critical traffic analysis on the tor network](https://doi.org/10.1145/3407023.3409180) - 2020 ACM paper which describes a method to deanonymize any hidden service on Tor based on traffic analysis.
 - [De-Anonymisation Attacks on Tor: A Survey](https://doi.org/10.1109/COMST.2021.3093615) - 2021 IEEE paper on known Tor attacks, techniques for the de-anonymization of Tor users and hidden services, and improvements to the Tor framework that help prevent the surveyed de-anonymization attacks.
-- [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [(English)](https://doi.org/10.5281/zenodo.24207675) - A free, open-source technical book about the Tor protocol, written in Italian. Published in 2026.
+- [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [(English Version)](https://doi.org/10.5281/zenodo.24207675) - 2026 free, open-source technical book about the Tor protocol, written in Italian.
 - [Performance and Security Improvements for Tor: A Survey](https://doi.org/10.1145/2946802) - 2016 ACM paper on the design weaknesses and challenges facing the Tor network as well as unresolved issues.
+- [Uncovering Tor: An Examination of the Network Structure](https://doi.org/10.1155/2018/4231326) - 2018 Hindawi paper that focuses on the network structures created between websites via hyperlinks to have insight into how virtual communities form on a network.
 ## Public reception, Impact, News, and Legislation
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
