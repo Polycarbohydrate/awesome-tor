@@ -2,7 +2,7 @@
 This project is released with a [Contributor Code of Conduct](https://github.com/Polycarbohydrate/awesome-tor/blob/main/CODE_OF_CONDUCT.md). By participating in this project, you agree to abide by its terms.
 ## Adding a resource to _Awesome Tor_
 Guidelines to follow:
-1. Must be related to [The Tor Project](https://www.torproject.org/).
+1. Must be related to The Tor Project.
 2. It must not be generated/created **entirely** by AI. AI assisted tools/projects will be accepted on a case-by-case basis. For example, a project with multilingual translations done by AI is fine when the majority of the original work is human made.  
 3. The resource must be of general interest. Adding a GitHub repository of a 20 line python program that scrapes torproject.org will be rejected. The addition must have some value.
 5. If adding a GitHub, GitLab, Codeberg, etc. make sure the repository is not archived. Exceptions are made for relatively big or important projects.
