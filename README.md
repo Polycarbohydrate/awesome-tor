@@ -15,8 +15,8 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
   - [Other applications](#other-applications)
 - [Bridges](#bridges)
 - [Learning Resources](#learning-resources)
+- [News](#news)
 - [Papers](#papers-1)
-- [Public reception, Impact, News, and Legislation](#public-reception-impact-news-and-legislation)
 - [State of the Onion](#state-of-the-onion)
 - [Whistleblowing](#whistleblowing)
 ## About Contents
@@ -177,7 +177,7 @@ _Under construction..._
 - [How much anonymity does network latency leak?](https://doi.org/10.1145/1698750.1698753) - ACM paper that presents two attacks on low-latency anonymity schemes - the Tor network and the MultiProxy proxy aggregator service.
 ### 2009
 - [Performance Measurements of Tor Hidden Services in Low-Bandwidth Access Networks](https://doi.org/10.1007/978-3-642-01957-9_20) - ACNS paper that measures and analyzes the bootstrapping client processes and different sub-steps of the Tor hidden service protocol under the influence of low-bandwidth access networks.
-## Public reception, Impact, News, and Legislation
+## News
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
 - [Anarcho-Tech NYC Wiki](https://github.com/AnarchoTechNYC/meta/wiki) - Wiki that explains how to stay private and anonymous online.
