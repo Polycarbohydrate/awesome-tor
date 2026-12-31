@@ -94,6 +94,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [sbws](https://gitlab.torproject.org/tpo/network-health/sbws) - A Tor bandwidth scanner that generates bandwidth files to be used by Directory Authorities.
 - [setup-tor](https://github.com/tor-actions/setup-tor) - Set up your GitHub Actions workflow with a specific version of Tor.
 - [Shadow](https://shadow.github.io/) - A discrete-event network simulator that runs the real Tor software as a plug-in.
+- [Silent.Exchange](https://silent.exchange/) - No-account crypto swap service with an official onion address (PGP-signed on its /verify page); works in Tor Browser with JavaScript off.
 - [StegoTorus](https://github.com/SRI-CSL/stegotorus) - A Camouflage Proxy for the Tor Anonymity System.
 - [Stem](https://stem.torproject.org/) - A Python controller library for Tor.
 - [Stormy](https://github.com/glamrock/stormy) - A wizard that helps people create Tor Onion Services with just a few clicks.
