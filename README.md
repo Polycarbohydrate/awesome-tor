@@ -7,6 +7,7 @@
 
 Tor is a free overlay network for enabling anonymous communication. Built on free and open-source software and more than seven thousand volunteer-operated relays worldwide, users can have their Internet traffic routed via a random path through the network.
 ## Contents
+- [About Contents](#about-contents)
 - [Official Manual](#official-manual)
 - [Applications](#applications)
   - [Tails](#tails)
@@ -14,9 +15,14 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
   - [Other applications](#other-applications)
 - [Bridges](#bridges)
 - [Learning Resources](#learning-resources)
-- [Public reception, Impact, News, and Legislation](#public-reception-impact-news-and-legislation)
+- [News](#news)
+- [Papers](#papers-1)
 - [State of the Onion](#state-of-the-onion)
 - [Whistleblowing](#whistleblowing)
+## About Contents
+_Under construction..._
+### Papers
+All papers listed are linked with their [DOI](https://www.doi.org/the-identifier/what-is-a-doi/). Papers that do not have a DOI are located in _Learning Resources_. Papers are all freely accessible to read.
 ## Official Manual
 - [About Tor Browser](https://support.torproject.org/about-tor/) - Learn what Tor Browser can do to protect your privacy and anonymity.
 - [Anti-fingerprinting](https://support.torproject.org/tor-browser/features/fingerprinting-protections/) - How Tor Browser mitigates browser fingerprinting.
@@ -37,7 +43,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Updating](https://support.torproject.org/tor-browser/getting-started/updating/) - How to update Tor Browser.
 ## Applications
 ### Tails
-*A portable, Debian-based OS that runs from the RAM, leaving no trace. Uses Tor Browser as the primary browser.*
+_A portable, Debian-based OS that runs from the RAM, leaving no trace. Uses Tor Browser as the primary browser._
 - [Contribute](https://tails.net/contribute/index.en.html)
 - [Documentation](https://tails.net/doc/index.en.html)
 - [Download](https://tails.net/install/index.en.html)
@@ -46,7 +52,7 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [News](https://tails.net/news/index.en.html)
 - [Support](https://tails.net/support/index.en.html)
 ### Tor / Tor Browser
-*Open-source web browser that enables anonymous communication by directing internet traffic through a free, worldwide, volunteer, overlay network to conceal location and usage from anyone conducting network surveillance or traffic analysis.*
+_Open-source web browser that enables anonymous communication by directing internet traffic through a free, worldwide, volunteer, overlay network to conceal location and usage from anyone conducting network surveillance or traffic analysis._
 - [About](https://www.torproject.org/about/history/)
 - [Community](https://community.torproject.org/)
 - [Donate](https://donate.torproject.org/)
@@ -137,8 +143,42 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Snowflake](https://snowflake.torproject.org/) - Making your internet activity appear as though you're using the internet for a regular video or voice call.
 - [Webtunnel](https://blog.torproject.org/introducing-webtunnel-evading-censorship-by-hiding-in-plain-sight/) - A censorship-resistant pluggable transport designed to mimic encrypted web traffic (HTTPS) inspired by HTTPT.
 ## Learning Resources
-- [Onion Routing Anatomy (Anatomia di Tor)](https://github.com/aleff-github/onion-routing-anatomy) - Free, open-source technical book on Tor internals with 20 reproducible laboratories on a private network. Developed with substantial AI contributions under human direction, without independent expert review. Includes AI-translated editions, including Russian, not independently checked by native speakers.
-## Public reception, Impact, News, and Legislation
+_Under construction..._
+## Papers
+### 2026
+- [Onion Routing Anatomy (Anatomia di Tor)](https://doi.org/10.5281/zenodo.24207180) [(English Version)](https://doi.org/10.5281/zenodo.24207675) - A free, open-source technical book about the Tor protocol, written in Italian.
+### 2024
+- [Investigating child sexual abuse material availability, searches, and users on the anonymous Tor network for a public health intervention strategy](https://doi.org/10.1038/s41598-024-58346-7) - Nature paper presents data collected on CSAM availability through onion services and statistics on CSAM users.
+### 2022
+- [ShorTor: Improving Tor Network Latency via Multi-hop Overlay Routing](https://doi.org/10.1109/SP46214.2022.9833619) - IEEE paper on ShorTor, a protocol for reducing latency on the Tor network.
+### 2021
+- [De-Anonymisation Attacks on Tor: A Survey](https://doi.org/10.1109/COMST.2021.3093615) - IEEE paper on known Tor attacks, techniques for the de-anonymization of Tor users and hidden services, and improvements to the Tor framework that help prevent the surveyed de-anonymization attacks.
+### 2020
+- [Critical traffic analysis on the tor network](https://doi.org/10.1145/3407023.3409180) - ACM paper which describes a method to deanonymize any hidden service on Tor based on traffic analysis.
+- [The potential harms of the Tor anonymity network cluster disproportionately in free countries](https://doi.org/10.1073/pnas.2011893117) - PNAS paper reviews the behaviors of Tor users in "free" compared to "not free" countries.
+### 2019
+- [Peel the onion: Recognition of Android apps behind the Tor Network](https://doi.org/10.48550/arXiv.1901.04434) - arXiv paper that presents a Proof-of-Concept and methodology for deanonymization attacks on Android devices through network traffic analysis.
+- [Spiders like Onions: on the Network of Tor Hidden Services](https://doi.org/10.1145/3308558.3313687) - ACM paper that aims to understand the topology of the Tor Hidden Services graph through extensive crawling.
+### 2018
+- [Shedding Light on the Dark Corners of the Internet: A Survey of Tor Research](https://doi.org/10.48550/arXiv.1803.02816) - arXiv paper that summarizes, analyzes, classifies, and quantifies 26 years of research on the Tor network.
+- [Uncovering Tor: An Examination of the Network Structure](https://doi.org/10.1155/2018/4231326) - Hindawi paper that focuses on the network structures created between websites via hyperlinks to have insight into how virtual communities form on a network.
+### 2017
+- [Waterfilling: Balancing the Tor network with maximum diversity](https://doi.org/10.1515/popets-2017-0013) - PoPETs article presenting the Waterfilling circuit selection method, which was designed in order to mitigate the risks of a successful end-to-end traffic correlation attack.
+### 2016
+- [ABRA CADABRA: Magically Increasing Network Utilization in Tor by Avoiding Bottlenecks](https://doi.org/10.1145/2994620.2994630) - ACM paper on ABRA (Avoiding Bottleneck Relay Algorithm), which can be used to allow some coordination between clients and relays with the aim of increasing network utilization.
+- [Honey Onions: a Framework for Characterizing and Identifying Misbehaving Tor HSDirs](https://doi.org/10.48550/arXiv.1610.06140) - arXiv paper on a framework to detect misbehaving Tor relays with HSDir capability.
+- [Performance and Security Improvements for Tor: A Survey](https://doi.org/10.1145/2946802) - ACM paper on the design weaknesses and challenges facing the Tor network as well as unresolved issues.
+### 2015
+- [A Model for Detecting Tor Encrypted Traffic using Supervised Machine Learning](https://doi.org/10.5815/ijcnis.2015.07.02) - IJCNIS paper that uses supervised machine learning algorithms to allow a local observer to fingerprint top 100 sites on Alexa.
+- [Defending Tor from Network Adversaries: A Case Study of Network Path Prediction](https://doi.org/10.48550/arXiv.1410.1823) - arXiv paper that aims to determine whether network path prediction techniques provide an accurate picture of the threat from such adversaries, and whether they can be used to avoid this threat.
+### 2013
+- [ScrambleSuit: A Polymorphic Network Protocol to Circumvent Censorship](https://doi.org/10.1145/2517840.2517856) - ACM paper that proposes a thin protocol layer above TCP whose purpose is to obfuscate the transported application data.
+- [The Parrot is Dead: Observing Unobservable Network Communications](https://doi.org/10.1109/SP.2013.14) - IEE paper which asserts censorship-resistant systems that try to hide through imitation of legitimate traffic is a flawed approach. 
+### 2010
+- [How much anonymity does network latency leak?](https://doi.org/10.1145/1698750.1698753) - ACM paper that presents two attacks on low-latency anonymity schemes - the Tor network and the MultiProxy proxy aggregator service.
+### 2009
+- [Performance Measurements of Tor Hidden Services in Low-Bandwidth Access Networks](https://doi.org/10.1007/978-3-642-01957-9_20) - ACNS paper that measures and analyzes the bootstrapping client processes and different sub-steps of the Tor hidden service protocol under the influence of low-bandwidth access networks.
+## News
 - [A close look at the Great Firewall of China](https://blog.torproject.org/closer-look-great-firewall-china/) - Some information about the censorship of Tor within China.
 - [Analyzing China's Blocking of Unpublished Tor Bridges](https://www.usenix.org/conference/foci18/presentation/dunna) - Study on how China blocks unlisted Tor bridges and how to prevent this.
 - [Anarcho-Tech NYC Wiki](https://github.com/AnarchoTechNYC/meta/wiki) - Wiki that explains how to stay private and anonymous online.
@@ -163,14 +203,14 @@ Tor is a free overlay network for enabling anonymous communication. Built on fre
 - [Understanding The Onion Router in 2024](https://www.privacyjournal.net/privacy/tor-network/) - Explains what Tor is; update for 2024.
 - [What is Tor?](https://www.amnesty.org/en/latest/campaigns/2024/02/what-is-tor-and-how-does-it-advance-human-rights/) - Gives a very good explanation for Tor, Onion Services, and how it promotes human rights.
 ## State of the Onion
-- [2019](https://www.youtube.com/watch?v=W0NR6M_08oM) - State of the Onion for the year 2019.
-- [2020](https://blog.torproject.org/state-of-the-onion-2020/) - State of the Onion for the year 2020.
-- [2021](https://blog.torproject.org/state-of-the-onion-2021/) - State of the Onion for the year 2021.
-- [2022](https://blog.torproject.org/state-of-the-onion-2022/) - State of the Onion for the year 2022.
-- [2023](https://blog.torproject.org/state-of-the-onion-2023/) - State of the Onion for the year 2023.
-- [2024](https://blog.torproject.org/state-of-the-onion-2024/) - State of the Onion for the year 2024.
-- [2025](https://blog.torproject.org/state-of-the-onion-2025/) - State of the Onion for the year 2025.
 - [2026](https://blog.torproject.org/event/state-of-the-onion-2026/) - State of the Onion for the year 2026.
+- [2025](https://blog.torproject.org/state-of-the-onion-2025/) - State of the Onion for the year 2025.
+- [2024](https://blog.torproject.org/state-of-the-onion-2024/) - State of the Onion for the year 2024.
+- [2023](https://blog.torproject.org/state-of-the-onion-2023/) - State of the Onion for the year 2023.
+- [2022](https://blog.torproject.org/state-of-the-onion-2022/) - State of the Onion for the year 2022.
+- [2021](https://blog.torproject.org/state-of-the-onion-2021/) - State of the Onion for the year 2021.
+- [2020](https://blog.torproject.org/state-of-the-onion-2020/) - State of the Onion for the year 2020.
+- [2019](https://www.youtube.com/watch?v=W0NR6M_08oM) - State of the Onion for the year 2019.
 ## Whistleblowing
 - [GlobaLeaks](https://globaleaks.org/) - A free, open-source software enabling anyone to easily set up and maintain a secure whistleblowing platform.
 - [SecureDrop](https://securedrop.org/) - An open-source whistleblower submission system that media organizations and NGOs can install to securely accept documents from anonymous sources.
